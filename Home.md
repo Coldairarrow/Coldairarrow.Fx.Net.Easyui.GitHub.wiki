@@ -449,4 +449,10 @@ QQ群：373144077
 
 若遇到任何问题或需要技术支持，请联系我。
 
+开源不易，生活压力大，感谢各位能够支持，欢迎资助（额度随意，公司寻求技术支持请私聊群主）
+
+![](https://raw.githubusercontent.com/Coldairarrow/UploadFiles/master/zhifubao.png)
+![](https://raw.githubusercontent.com/Coldairarrow/UploadFiles/master/weixin.png)
+
+
 \---------------------学习永无止境，技术永无上限，代码就是艺术-----------------------
