@@ -443,7 +443,8 @@ Github:<https://github.com/Coldairarrow>，请Statrt
 
 博客园：<https://www.cnblogs.com/coldairarrow/>
 
-QQ群：373144077
+QQ群1（已满）
+QQ群2:579202910
 
 本人将会对这个快速开发框架不断完善与维护，希望能够帮助到各位
 
